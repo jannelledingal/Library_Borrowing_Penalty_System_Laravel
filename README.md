@@ -1,3 +1,29 @@
+## Library Management System
+
+Samople Displays
+
+<img width="1009" height="520" alt="image" src="https://github.com/user-attachments/assets/2ebbaeb3-682b-4141-88f3-6dfc6f4a3526" />
+
+<img width="1155" height="605" alt="image" src="https://github.com/user-attachments/assets/07cbd152-6f16-4366-9d91-29eb3633f21f" />
+
+<img width="944" height="576" alt="image" src="https://github.com/user-attachments/assets/2ac8b578-2ec7-4dfe-9c03-3929af5c7b68" />
+
+<img width="1155" height="628" alt="image" src="https://github.com/user-attachments/assets/eec72c56-b98d-4d98-a72a-01a18443ac09" />
+
+<img width="973" height="577" alt="image" src="https://github.com/user-attachments/assets/91f872a2-bcea-45ce-b538-d040ca46dd90" />
+
+<img width="1174" height="601" alt="image" src="https://github.com/user-attachments/assets/e1dc92ce-9834-46ec-915e-b22663c64744" />
+
+<img width="972" height="599" alt="image" src="https://github.com/user-attachments/assets/4890836b-4635-4160-b1ab-3ff002a72075" />
+<img width="1164" height="543" alt="image" src="https://github.com/user-attachments/assets/5309ef61-4b2b-4a04-b570-c41f6d9721ee" />
+
+<img width="1181" height="539" alt="image" src="https://github.com/user-attachments/assets/2de98031-5e53-4aef-83ed-cb6313021ac5" />
+<img width="936" height="603" alt="image" src="https://github.com/user-attachments/assets/7b0c3d8f-3bd9-41f1-b1f7-cc1f4fe0f1d0" />
+
+
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
